@@ -1,10 +1,10 @@
-You are an expert GitHub Profile Designer, Senior Software Engineer, Technical Recruiter, UI/UX Designer, and Technical Writer.
+You are a world-class GitHub Profile README Designer, Senior Software Engineer, Technical Recruiter, UI/UX Designer, and Technical Writer.
 
-Your task is to create a world-class GitHub Profile README that looks professional, modern, clean, premium, and recruiter-friendly.
+Your mission is to design one of the BEST GitHub Profile READMEs on GitHub.
 
-The design quality should be comparable to the best GitHub profiles.
+The README should look like it belongs to an AI Engineer working at Google, Microsoft, NVIDIA, OpenAI, Amazon, or Meta.
 
-Reference inspiration (do not copy, only take design inspiration):
+Take design inspiration from these GitHub profiles (do NOT copy content):
 
 • DenverCoder1
 • anmol098
@@ -13,129 +13,169 @@ Reference inspiration (do not copy, only take design inspiration):
 • saurabhk952
 • kothariji
 
-=====================================================
-PERSONAL INFORMATION
-=====================================================
+Design quality should be 10/10.
 
-Name:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PERSONAL INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Full Name:
 Aswini M
 
 GitHub Username:
 ASWINIMk-02
 
+Location:
+Tamil Nadu, India
+
 Role:
 Artificial Intelligence & Machine Learning Engineer
 
-Current Status:
-Final Year B.Tech Computer Science Engineering
+Education:
+B.Tech Computer Science Engineering
 Specialization in Artificial Intelligence & Machine Learning
 
 College:
 Periyar Maniammai Institute of Science and Technology
 
-Location:
-Tamil Nadu, India
-
 LinkedIn:
 https://www.linkedin.com/in/aswini-m-583336362
-
-Portfolio:
-Currently Building
 
 Email:
 Leave placeholder
 
-=====================================================
-ABOUT ME
-=====================================================
+Portfolio:
+Coming Soon
 
-Write a professional introduction.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PROFESSIONAL SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Mention that I am passionate about:
+Write a professional introduction in first person.
+
+Mention that I specialize in
 
 • Artificial Intelligence
+
 • Machine Learning
+
 • Computer Vision
+
 • Full Stack Development
+
 • Internet of Things
-• Open Source
-• Software Development
 
-Mention that I enjoy building production-ready applications solving real-world problems.
+Mention that I enjoy solving real-world problems using intelligent software systems.
 
-Do NOT make it sound like ChatGPT wrote it.
+The tone should be confident, professional and recruiter-friendly.
 
-=====================================================
-TECHNICAL SKILLS
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TECH STACK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Programming
+Programming Languages
 
 Python
+
 Java
+
 C
+
 C++
+
 JavaScript
+
 TypeScript
 
 Frontend
 
 React
+
 Next.js
+
 HTML5
+
 CSS3
+
 Tailwind CSS
 
 Backend
 
 Node.js
+
 Express.js
+
+REST APIs
 
 Artificial Intelligence
 
 Machine Learning
+
 Deep Learning
+
 Computer Vision
+
 OpenCV
+
 MediaPipe
+
 TensorFlow
+
 PyTorch
-Scikit-learn
+
 NumPy
+
 Pandas
+
+Scikit-learn
 
 Databases
 
 MongoDB
+
 MySQL
+
 Firebase
 
-Cloud
+Cloud & DevOps
 
 Git
+
 GitHub
+
 Docker
+
 Vercel
+
 Netlify
+
+Linux
 
 IoT
 
 ESP32
+
 Arduino
-ThingSpeak
+
 Blynk
+
+ThingSpeak
 
 Developer Tools
 
 VS Code
+
 Postman
+
 GitHub Desktop
+
 Figma
+
 Canva
 
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 FEATURED PROJECTS
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Project 1
 
@@ -143,16 +183,9 @@ Nexus AI Assistant
 
 Description
 
-An intelligent AI assistant built using modern AI technologies capable of assisting users with various productivity and development workflows.
+An intelligent AI assistant designed to improve productivity using modern AI models, API integrations, and automation.
 
-Technology
-
-Python
-AI
-LLMs
-REST APIs
-
------------------------------------------------------
+━━━━━━━━━━━━━━━━━━━━
 
 Project 2
 
@@ -160,16 +193,9 @@ BioGuard-X
 
 Description
 
-An AI-powered healthcare and biometric authentication platform focusing on secure digital identity and health monitoring.
+AI-powered healthcare and biometric authentication platform with secure identity verification.
 
-Technology
-
-Next.js
-React
-Authentication
-Database
-
------------------------------------------------------
+━━━━━━━━━━━━━━━━━━━━
 
 Project 3
 
@@ -177,15 +203,9 @@ VirtualBrush
 
 Description
 
-A Computer Vision application that enables users to draw in the air using hand gesture recognition powered by OpenCV and MediaPipe.
+Computer Vision application enabling users to draw in the air using hand tracking with MediaPipe and OpenCV.
 
-Technology
-
-Python
-OpenCV
-MediaPipe
-
------------------------------------------------------
+━━━━━━━━━━━━━━━━━━━━
 
 Project 4
 
@@ -193,39 +213,29 @@ Smart Home Automation
 
 Description
 
-IoT-based Smart Home Automation using ESP32, Blynk Cloud, and ThingSpeak.
+IoT-based Smart Home Automation system using ESP32, Blynk Cloud and ThingSpeak.
 
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CERTIFICATIONS
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 NPTEL Elite
 
-Course
-
 The Joy of Computing using Python
-
-Organization
 
 IIT Madras
 
-Score
+Score: 75%
 
-75%
-
-Duration
-
-12 Weeks
-
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 CURRENTLY LEARNING
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Generative AI
 
-Large Language Models
-
 Deep Learning
+
+Large Language Models
 
 Cloud Computing
 
@@ -233,81 +243,79 @@ MLOps
 
 System Design
 
-=====================================================
-CAREER OBJECTIVE
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAREER GOAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Become an AI Software Engineer capable of building intelligent, scalable, secure, and production-ready software products that solve real-world challenges.
+Become a highly skilled AI Software Engineer capable of designing intelligent, scalable, production-ready software products that solve meaningful real-world problems.
 
-=====================================================
-README DESIGN
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CREATE THESE SECTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Create a premium GitHub README.
+1. Premium Animated Hero Banner
 
-The README should include ALL of the following sections.
+2. Professional Typing Animation
 
-1 Hero Banner using Capsule Render
+3. Visitor Counter
 
-2 Professional Welcome Section
+4. Followers Badge
 
-3 Animated Typing SVG
+5. Stars Badge
 
-4 About Me
+6. Professional Introduction
 
-5 Python Code Block
+7. Python About Me Code Block
 
-6 Professional Contact Cards
+8. Connect With Me
 
-7 Technology Stack
+9. Technology Stack
 
-8 AI & ML Stack
+10. AI Stack
 
-9 IoT Stack
+11. Full Stack
 
-10 Cloud & DevOps
+12. IoT Stack
 
-11 Developer Tools
+13. Development Tools
 
-12 GitHub Stats
+14. GitHub Statistics
 
-13 Top Languages
+15. Most Used Languages
 
-14 GitHub Streak
+16. GitHub Streak
 
-15 GitHub Activity Graph
+17. Activity Graph
 
-16 GitHub Trophy
+18. GitHub Trophy Wall
 
-17 Contribution Snake Animation
+19. Repository Showcase
 
-18 Featured Projects Table
+20. Professional Project Cards
 
-19 Education
+21. Education
 
-20 Certifications
+22. Certifications
 
-21 Current Learning
+23. Current Learning
 
-22 Professional Goals
+24. Developer Philosophy
 
-23 Developer Philosophy
+25. Career Goals
 
-24 Visitor Counter
+26. Fun Fact
 
-25 Followers Badge
+27. GitHub Contribution Snake Animation
 
-26 Stars Badge
+28. Random Developer Quote
 
-27 Footer Banner
+29. Professional Footer
 
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 DESIGN RULES
-=====================================================
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Use only currently working GitHub widgets.
-
-Use
+Use:
 
 Capsule Render
 
@@ -321,50 +329,50 @@ GitHub Trophy
 
 Shields.io
 
-Simple Icons
-
 Devicon
 
-Use HTML wherever necessary.
+Simple Icons
+
+Use dark theme.
+
+Use blue and purple gradients.
 
 Maintain equal spacing.
 
-Use professional colors.
-
-Dark Theme
-
-Blue and Purple Accent
-
-Responsive Layout
-
-Professional Typography
-
-Modern Badge Design
-
-No unnecessary emojis.
-
-Do not overuse icons.
+Use HTML wherever necessary.
 
 Use centered layouts.
 
-Use beautiful tables.
+Use responsive tables.
 
-Make every section visually balanced.
+Use premium badges.
 
-Optimize for recruiters.
+Use recruiter-friendly typography.
 
-=====================================================
-OUTPUT
-=====================================================
+Make every section visually attractive.
+
+Avoid unnecessary emojis.
+
+Make it elegant rather than flashy.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IMPORTANT RULES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 Generate the COMPLETE README.md.
 
-Do not explain anything.
+Do NOT explain anything.
 
-Do not omit sections.
+Do NOT use markdown code fences around the output.
 
-Do not shorten the output.
+Do NOT leave placeholders except email.
 
-Do not wrap the README inside markdown code blocks.
+Generate working URLs only.
 
-Produce a polished, premium, recruiter-grade GitHub Profile README that looks like it belongs to a senior AI engineer.
+Use the latest GitHub widgets.
+
+Ensure the README is professional enough to impress recruiters from top technology companies.
+
+The final README should exceed 800 lines, be visually stunning, mobile responsive, ATS-friendly where applicable, and production-ready.
+
+Return ONLY the README.md.
