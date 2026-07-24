@@ -1,265 +1,370 @@
-# <div align="center">
+You are an expert GitHub Profile Designer, Senior Software Engineer, Technical Recruiter, UI/UX Designer, and Technical Writer.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=ASWINI%20M&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=AI%20%7C%20ML%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Computer%20Vision&descAlignY=60"/>
+Your task is to create a world-class GitHub Profile README that looks professional, modern, clean, premium, and recruiter-friendly.
 
-# Hi 👋 I'm Aswini M
+The design quality should be comparable to the best GitHub profiles.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=900&lines=B.Tech+CSE+(AI+%26+ML)+Student;AI+%26+Machine+Learning+Enthusiast;Full+Stack+Developer;Computer+Vision+Developer;Open+Source+Learner"/>
+Reference inspiration (do not copy, only take design inspiration):
 
-</div>
+• DenverCoder1
+• anmol098
+• rahuldkjain
+• trinib
+• saurabhk952
+• kothariji
 
----
+=====================================================
+PERSONAL INFORMATION
+=====================================================
 
-## 👨‍💻 About Me
+Name:
+Aswini M
 
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+GitHub Username:
+ASWINIMk-02
 
-```python
-class Aswini:
+Role:
+Artificial Intelligence & Machine Learning Engineer
 
-    def __init__(self):
-        self.name = "Aswini M"
-        self.location = "Tamil Nadu, India"
+Current Status:
+Final Year B.Tech Computer Science Engineering
+Specialization in Artificial Intelligence & Machine Learning
 
-        self.education = (
-            "B.Tech Computer Science Engineering "
-            "(AI & Machine Learning)"
-        )
+College:
+Periyar Maniammai Institute of Science and Technology
 
-        self.college = (
-            "Periyar Maniammai Institute of "
-            "Science and Technology"
-        )
+Location:
+Tamil Nadu, India
 
-        self.languages = [
-            "Python",
-            "Java",
-            "C",
-            "C++",
-            "JavaScript"
-        ]
+LinkedIn:
+https://www.linkedin.com/in/aswini-m-583336362
 
-        self.web = [
-            "React",
-            "Next.js",
-            "Node.js"
-        ]
+Portfolio:
+Currently Building
 
-        self.ai = [
-            "Machine Learning",
-            "Computer Vision",
-            "OpenCV",
-            "MediaPipe"
-        ]
+Email:
+Leave placeholder
 
-        self.learning = [
-            "Deep Learning",
-            "Generative AI",
-            "Cloud Computing"
-        ]
+=====================================================
+ABOUT ME
+=====================================================
 
-    def motto(self):
-        return "Build. Learn. Improve. Repeat."
-```
+Write a professional introduction.
 
-* 🎓 B.Tech CSE (AI & ML)
-* 🤖 Passionate about Artificial Intelligence
-* 💻 Full Stack Web Development
-* 👁️ Computer Vision Projects
-* 🌱 Learning Advanced AI Technologies
-* 🚀 Building impactful real-world applications
+Mention that I am passionate about:
 
----
+• Artificial Intelligence
+• Machine Learning
+• Computer Vision
+• Full Stack Development
+• Internet of Things
+• Open Source
+• Software Development
 
-# 🌐 Connect With Me
+Mention that I enjoy building production-ready applications solving real-world problems.
 
-<p align="center">
+Do NOT make it sound like ChatGPT wrote it.
 
-<a href="https://github.com/ASWINIMk-02">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+=====================================================
+TECHNICAL SKILLS
+=====================================================
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+Programming
 
-<a href="mailto:yourmail@example.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Python
+Java
+C
+C++
+JavaScript
+TypeScript
 
-</p>
+Frontend
 
----
+React
+Next.js
+HTML5
+CSS3
+Tailwind CSS
 
-# 💻 Tech Stack
+Backend
 
-### Languages
+Node.js
+Express.js
 
-<p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-</p>
-
-### Frontend
-
-<p>
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react"/>
-
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs"/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5"/>
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3"/>
-
-</p>
-
-### Backend
-
-<p>
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js"/>
-
-</p>
-
-### AI & ML
-
-<p>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv"/>
-
-<img src="https://img.shields.io/badge/MediaPipe-4285F4?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=flat-square"/>
-
-</p>
-
-### Tools
-
-<p>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github"/>
-
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode"/>
-
-</p>
-
----
-
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/ASWINIMk-02">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=ASWINIMk-02&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117"/>
-
-</a>
-
-<a href="https://github.com/ASWINIMk-02">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ASWINIMk-02&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
-
-</a>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ASWINIMk-02&theme=tokyonight-duo&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ASWINIMk-02&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ASWINIMk-02&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-| Project                   | Technologies                | Description                                       |
-| ------------------------- | --------------------------- | ------------------------------------------------- |
-| **Nexus AI Assistant**    | Python • AI                 | Intelligent AI assistant with modern architecture |
-| **VirtualBrush**          | Python • OpenCV • MediaPipe | Air drawing using real-time hand tracking         |
-| **BioGuard-X**            | Next.js • React             | Smart healthcare and biometric security platform  |
-| **Smart Home Automation** | ESP32 • IoT • Blynk         | IoT-based home automation system                  |
-
----
-
-# 🌱 Currently Learning
-
-```text
 Artificial Intelligence
-      ↓
+
+Machine Learning
 Deep Learning
-      ↓
+Computer Vision
+OpenCV
+MediaPipe
+TensorFlow
+PyTorch
+Scikit-learn
+NumPy
+Pandas
+
+Databases
+
+MongoDB
+MySQL
+Firebase
+
+Cloud
+
+Git
+GitHub
+Docker
+Vercel
+Netlify
+
+IoT
+
+ESP32
+Arduino
+ThingSpeak
+Blynk
+
+Developer Tools
+
+VS Code
+Postman
+GitHub Desktop
+Figma
+Canva
+
+=====================================================
+FEATURED PROJECTS
+=====================================================
+
+Project 1
+
+Nexus AI Assistant
+
+Description
+
+An intelligent AI assistant built using modern AI technologies capable of assisting users with various productivity and development workflows.
+
+Technology
+
+Python
+AI
+LLMs
+REST APIs
+
+-----------------------------------------------------
+
+Project 2
+
+BioGuard-X
+
+Description
+
+An AI-powered healthcare and biometric authentication platform focusing on secure digital identity and health monitoring.
+
+Technology
+
+Next.js
+React
+Authentication
+Database
+
+-----------------------------------------------------
+
+Project 3
+
+VirtualBrush
+
+Description
+
+A Computer Vision application that enables users to draw in the air using hand gesture recognition powered by OpenCV and MediaPipe.
+
+Technology
+
+Python
+OpenCV
+MediaPipe
+
+-----------------------------------------------------
+
+Project 4
+
+Smart Home Automation
+
+Description
+
+IoT-based Smart Home Automation using ESP32, Blynk Cloud, and ThingSpeak.
+
+=====================================================
+CERTIFICATIONS
+=====================================================
+
+NPTEL Elite
+
+Course
+
+The Joy of Computing using Python
+
+Organization
+
+IIT Madras
+
+Score
+
+75%
+
+Duration
+
+12 Weeks
+
+=====================================================
+CURRENTLY LEARNING
+=====================================================
+
 Generative AI
-      ↓
+
+Large Language Models
+
+Deep Learning
+
 Cloud Computing
-      ↓
-Full Stack Development
-```
 
----
+MLOps
 
-# 🎯 Goals
+System Design
 
-* Build industry-level AI applications
-* Contribute to Open Source
-* Master Computer Vision
-* Learn Cloud & DevOps
-* Become an AI Software Engineer
+=====================================================
+CAREER OBJECTIVE
+=====================================================
 
----
+Become an AI Software Engineer capable of building intelligent, scalable, secure, and production-ready software products that solve real-world challenges.
 
-# 📈 Profile Views
+=====================================================
+README DESIGN
+=====================================================
 
-<p align="center">
+Create a premium GitHub README.
 
-<img src="https://komarev.com/ghpvc/?username=ASWINIMk-02&label=Profile%20Views&color=0e75b6&style=flat"/>
+The README should include ALL of the following sections.
 
-</p>
+1 Hero Banner using Capsule Render
 
----
+2 Professional Welcome Section
 
-<div align="center">
+3 Animated Typing SVG
 
-### ⭐ "Code with passion. Learn with curiosity. Build for impact."
+4 About Me
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+5 Python Code Block
 
-</div>
+6 Professional Contact Cards
+
+7 Technology Stack
+
+8 AI & ML Stack
+
+9 IoT Stack
+
+10 Cloud & DevOps
+
+11 Developer Tools
+
+12 GitHub Stats
+
+13 Top Languages
+
+14 GitHub Streak
+
+15 GitHub Activity Graph
+
+16 GitHub Trophy
+
+17 Contribution Snake Animation
+
+18 Featured Projects Table
+
+19 Education
+
+20 Certifications
+
+21 Current Learning
+
+22 Professional Goals
+
+23 Developer Philosophy
+
+24 Visitor Counter
+
+25 Followers Badge
+
+26 Stars Badge
+
+27 Footer Banner
+
+=====================================================
+DESIGN RULES
+=====================================================
+
+Use only currently working GitHub widgets.
+
+Use
+
+Capsule Render
+
+Readme Typing SVG
+
+GitHub Readme Stats
+
+GitHub Activity Graph
+
+GitHub Trophy
+
+Shields.io
+
+Simple Icons
+
+Devicon
+
+Use HTML wherever necessary.
+
+Maintain equal spacing.
+
+Use professional colors.
+
+Dark Theme
+
+Blue and Purple Accent
+
+Responsive Layout
+
+Professional Typography
+
+Modern Badge Design
+
+No unnecessary emojis.
+
+Do not overuse icons.
+
+Use centered layouts.
+
+Use beautiful tables.
+
+Make every section visually balanced.
+
+Optimize for recruiters.
+
+=====================================================
+OUTPUT
+=====================================================
+
+Generate the COMPLETE README.md.
+
+Do not explain anything.
+
+Do not omit sections.
+
+Do not shorten the output.
+
+Do not wrap the README inside markdown code blocks.
+
+Produce a polished, premium, recruiter-grade GitHub Profile README that looks like it belongs to a senior AI engineer.
